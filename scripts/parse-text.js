@@ -17,7 +17,6 @@ let allsents = function(arr) {
   }
   return all;
 }
-
 // console.log(allsents(goods));
 // console.log(allsents(neuts));
 // console.log(allsents(bads));
@@ -27,10 +26,7 @@ let currentKP = "";
 
 
 // get new data every 60 seconds
-// setInterval(getData, 60000);
 setInterval(getData, 40000);  // 40 seconds
-
-
 
 function getData() {
 
@@ -64,7 +60,7 @@ function getData() {
   let checkStrays = "";
   let r = 0;
   let rend = 120;
-  const strayChars = [",", ":", ".", ")", " ", "!", "?", "’", "”", "'", "\""];
+  const strayChars = [",", ":", ".", ")", " ", "!", "?", "â€™", "â€", "'", "\""];
   for (let panel in panels) {
     if (currentKP == "low") {
       r = Math.floor(Math.random() * (gsl - 120));
@@ -117,6 +113,3 @@ function getData() {
     // fadetext();
   }
 }
-
-
-
