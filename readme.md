@@ -2,7 +2,7 @@
 
 Dave and Fania Everitt, with Alice Tuppen-Corps
 
-An online artwork extracting phrases from individual diary entries containing words selected according to the intensity of live space weather data.
+[Personal Space](https://personal-space.daveeveritt.org) is an online artwork extracting phrases from individual diary entries containing words selected according to the intensity of live space weather data.
 
 ## The text
 
